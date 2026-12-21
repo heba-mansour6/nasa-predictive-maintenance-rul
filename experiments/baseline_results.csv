@@ -1,7 +1,7 @@
 Model,Split,RMSE,MAE,R2,NASA Score,Train Time (s)
-Trivial (Mean RUL),Validation,48.3495,42.56,-0.0228,67014.6076,0.0012
-Trivial (Mean RUL),Test,41.8913,36.1388,-0.0162,19105.9653,0.0012
-Ridge Regression,Validation,17.7501,13.9277,0.8622,510.2471,0.1208
-Ridge Regression,Test,17.3148,14.2172,0.8264,441.0969,0.1208
-Random Forest,Validation,14.8972,10.5858,0.9029,494.8423,16.2956
-Random Forest,Test,18.0438,13.4775,0.8115,535.9613,16.2956
+Trivial (Mean RUL),Validation,54.270,48.701,-0.099,13069.706,0.001
+Trivial (Mean RUL),Test,45.791,36.616,-0.214,73242.892,0.001
+Ridge Regression,Validation,26.451,23.279,0.739,422.771,0.150
+Ridge Regression,Test,26.108,22.420,0.605,3199.729,0.150
+Random Forest,Validation,25.806,20.596,0.752,431.335,20.892
+Random Forest,Test,25.304,18.939,0.629,4533.579,20.892
